@@ -47,7 +47,7 @@ export default function Process() {
           <div className="absolute left-[28px] md:left-1/2 top-0 bottom-0 w-0.5 bg-border -translate-x-1/2 hidden md:block" />
           <div className="absolute left-[28px] top-0 bottom-0 w-0.5 bg-border -translate-x-1/2 md:hidden" />
 
-          <div className="space-y-12">
+          <div className="space-y-24">
             {steps.map((step, idx) => (
               <motion.div
                 key={idx}
@@ -61,14 +61,14 @@ export default function Process() {
               >
                 {/* Content Side */}
                 <div className="flex-1 md:text-right w-full">
-                   <div className={`${idx % 2 === 0 ? "md:text-left" : "md:text-right"} pl-16 md:pl-0`}>
+                   <div className={`${idx % 2 === 0 ? "md:text-left" : "md:text-right"} pl-20 md:pl-12`}>
                     <h3 className="text-2xl font-bold font-heading text-primary mb-2">{step.title}</h3>
                     <p className="text-muted-foreground">{step.description}</p>
                    </div>
                 </div>
 
                 {/* Icon Center */}
-                <div className="absolute left-0 md:left-1/2 -translate-x-0 md:-translate-x-1/2 w-14 h-14 rounded-full bg-card border-4 border-background shadow-xl flex items-center justify-center z-10">
+                <div className="absolute left-0 md:left-1/2 -translate-x-0 md:-translate-x-1/2 w-16 h-16 rounded-full bg-card border-4 border-background shadow-xl flex items-center justify-center z-10">
                   <div className="text-primary">{step.icon}</div>
                 </div>
 

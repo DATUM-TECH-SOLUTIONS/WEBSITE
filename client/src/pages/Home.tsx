@@ -24,8 +24,8 @@ export default function Home() {
               Data Analytics & Automation Agency
             </span>
             <h1 className="text-4xl md:text-7xl font-heading font-extrabold tracking-tight mb-8 leading-tight">
-              One Stop For All Your <br />
-              <span className="text-gradient-cyan">Data Problems</span>
+              one stop for all your <br />
+              <span className="text-gradient-cyan">data problems</span>
             </h1>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto mb-10 leading-relaxed">
               We help businesses unlock the true potential of their data through modern engineering,
@@ -47,22 +47,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Stats/Logo Ticker Placeholder */}
-      <div className="border-y border-border bg-card/50 backdrop-blur-sm">
-        <div className="container mx-auto py-8">
-          <p className="text-center text-muted-foreground text-sm font-semibold uppercase tracking-widest mb-6">
-            Trusted by forward-thinking companies
-          </p>
-          <div className="flex flex-wrap justify-center gap-8 md:gap-16 opacity-50 grayscale hover:grayscale-0 transition-all duration-500">
-            {/* Using text for logos to keep it simple but you could use SVGs */}
-            <span className="text-xl font-bold font-heading">ACME Corp</span>
-            <span className="text-xl font-bold font-heading">Globex</span>
-            <span className="text-xl font-bold font-heading">Soylent</span>
-            <span className="text-xl font-bold font-heading">Initech</span>
-            <span className="text-xl font-bold font-heading">Umbrella</span>
-          </div>
-        </div>
-      </div>
 
       {/* Services Highlight */}
       <section className="py-24 bg-background">

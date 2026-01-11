@@ -14,7 +14,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
 import { SectionHeader } from "@/components/SectionHeader";
-import { Mail, Phone, MapPin, Loader2, Send } from "lucide-react";
+import { Mail, Phone, Linkedin, Loader2, Send } from "lucide-react";
 
 export default function Contact() {
   const submitContact = useSubmitContact();
@@ -53,11 +53,11 @@ export default function Contact() {
               <div className="space-y-6">
                 <div className="flex items-start gap-4">
                   <div className="p-3 bg-primary/10 rounded-lg text-primary">
-                    <Mail className="w-5 h-5" />
+                    <Linkedin className="w-5 h-5" />
                   </div>
                   <div>
-                    <p className="font-semibold mb-1">Email</p>
-                    <a href="mailto:hello@datum.agency" className="text-muted-foreground hover:text-primary transition-colors">hello@datum.agency</a>
+                    <p className="font-semibold mb-1">LinkedIn</p>
+                    <a href="https://linkedin.com/company/datumanalytics" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">Datum Analytics</a>
                   </div>
                 </div>
                 
@@ -67,31 +67,24 @@ export default function Contact() {
                   </div>
                   <div>
                     <p className="font-semibold mb-1">Phone</p>
-                    <a href="tel:+15550000000" className="text-muted-foreground hover:text-primary transition-colors">+1 (555) 000-0000</a>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-4">
-                  <div className="p-3 bg-primary/10 rounded-lg text-primary">
-                    <MapPin className="w-5 h-5" />
-                  </div>
-                  <div>
-                    <p className="font-semibold mb-1">Office</p>
-                    <p className="text-muted-foreground">
-                      123 Data Street, Suite 404<br />
-                      Tech City, TC 90210
-                    </p>
+                    <a href="tel:+919876543210" className="text-muted-foreground hover:text-primary transition-colors">+91 98765 43210</a>
                   </div>
                 </div>
               </div>
             </div>
             
             <div className="p-8 rounded-2xl bg-gradient-to-br from-primary/20 to-secondary/20 border border-primary/20">
-               <h4 className="font-heading font-bold mb-2">FAQ</h4>
-               <p className="text-sm text-muted-foreground">
-                 <strong>What's your typical project timeline?</strong><br/>
-                 Most projects range from 2-6 weeks depending on complexity.
-               </p>
+               <h4 className="font-heading font-bold mb-4">FAQ</h4>
+               <div className="space-y-4">
+                 <p className="text-sm text-muted-foreground">
+                   <strong>Is our data safe with you?</strong><br/>
+                   Yes, data security is our top priority. We use enterprise-grade encryption and follow strict confidentiality protocols for all client data.
+                 </p>
+                 <p className="text-sm text-muted-foreground">
+                   <strong>What's your typical project timeline?</strong><br/>
+                   Most projects range from 2-6 weeks depending on complexity.
+                 </p>
+               </div>
             </div>
           </div>
 

@@ -26,8 +26,8 @@ export default function Services() {
               "Interactive visualizations",
               "Automated PDF reporting"
             ]}
-            image="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=2070"
-            // HTML Comment: Dashboard analytics screen
+            image="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=2070"
+            // HTML Comment: Data dashboard on screen
           />
 
           <ServiceBlock
@@ -35,15 +35,15 @@ export default function Services() {
             reversed
             icon={<Workflow className="w-8 h-8 text-purple-400" />}
             title="Workflow Automation"
-            description="Manual data entry is a waste of human potential. We build automated workflows that connect your apps (Salesforce, HubSpot, Slack, etc.) to streamline operations and reduce errors."
+            description="Manual data entry is a waste of human potential. We build automated workflows that connect your apps to streamline operations, building websites, and customize software."
             features={[
-              "Zapier / Make.com integration",
+              "Building websites",
+              "Customize software",
               "Custom API connectors",
-              "Automated email sequences",
               "Error handling & logging"
             ]}
-            image="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=2070"
-            // HTML Comment: Technology connection abstract
+            image="https://images.unsplash.com/photo-1518432031352-d6fc5c10da5a?auto=format&fit=crop&q=80&w=2070"
+            // HTML Comment: Software development abstract
           />
 
           <ServiceBlock
