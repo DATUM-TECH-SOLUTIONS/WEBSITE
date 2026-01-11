@@ -61,7 +61,7 @@ export default function Process() {
               >
                 {/* Content Side */}
                 <div className="flex-1 md:text-right w-full">
-                   <div className={`${idx % 2 === 0 ? "md:text-left" : "md:text-right"} pl-20 md:pl-12`}>
+                   <div className={`${idx % 2 === 0 ? "md:text-left" : "md:text-right"} pl-20 md:pl-0 ${idx % 2 === 0 ? "" : "md:pr-20"}`}>
                     <h3 className="text-2xl font-bold font-heading text-primary mb-2">{step.title}</h3>
                     <p className="text-muted-foreground">{step.description}</p>
                    </div>

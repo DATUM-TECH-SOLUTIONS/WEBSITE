@@ -57,8 +57,8 @@ export default function Services() {
               "Data cleaning & transformation",
               "Database migration"
             ]}
-            image="https://images.unsplash.com/photo-1558494949-ef526b0042a0?auto=format&fit=crop&q=80&w=2070"
-            // HTML Comment: Server room or code structure
+            image="https://images.unsplash.com/photo-1544383835-bda2bc66a55d?auto=format&fit=crop&q=80&w=2070"
+            // HTML Comment: Modern data infrastructure
           />
         </div>
 
