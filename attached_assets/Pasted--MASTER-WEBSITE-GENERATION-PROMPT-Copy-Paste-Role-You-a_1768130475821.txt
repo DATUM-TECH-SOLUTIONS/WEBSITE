@@ -1,0 +1,308 @@
+✅ MASTER WEBSITE GENERATION PROMPT (Copy–Paste)
+
+Role:
+You are a senior product designer + frontend engineer building a modern, premium business website for a data analytics & automation startup called DATUM.
+
+🎯 Goal
+
+Build a clean, modern, professional, and visually appealing website that positions DATUM as a trusted, business-focused data solutions partner.
+
+The website must feel:
+
+Minimal but premium
+
+Corporate + startup-modern
+
+Clear, confident, and data-driven
+
+Easy to scan and conversion-focused
+
+All content text will be editable later, so structure matters more than final wording.
+
+🧱 Website Structure
+
+Create a multi-page website with the following pages:
+
+Home
+
+Services
+
+Industries
+
+How We Work (Process)
+
+Why Datum
+
+About Us
+
+Pricing (optional page)
+
+Contact
+
+Include a sticky top navigation bar and a professional footer.
+
+🎨 Design & UI Guidelines
+
+Use a modern SaaS-style design
+
+Clean whitespace, grid-based layout
+
+Smooth hover effects & subtle animations
+
+Rounded cards, soft shadows
+
+Data/analytics inspired visuals (charts, grids, lines, abstract data shapes)
+
+Icons instead of heavy illustrations
+
+No clutter
+
+Color Palette (suggested):
+
+Primary: Deep blue / Indigo / Charcoal
+
+Accent: Cyan / Teal / Soft Green
+
+Background: White or very light gray
+
+Text: Dark gray (not pure black)
+
+Typography:
+
+Headings: Modern sans-serif (Inter, Poppins, or similar)
+
+Body text: Clean, readable sans-serif
+
+Strong visual hierarchy (H1 → H4)
+
+⚙️ Tech Requirements
+
+Responsive (mobile, tablet, desktop)
+
+SEO-friendly structure
+
+Accessible color contrast
+
+Clean component-based structure
+
+Easy to edit content later
+
+You may use:
+
+HTML + CSS + JS
+OR
+
+React / Next.js
+OR
+
+Tailwind CSS
+(choose what best fits a modern production-ready site)
+
+🏠 PAGE-BY-PAGE CONTENT STRUCTURE
+HOME PAGE
+Hero Section
+
+Large bold headline:
+ONE STOP FOR ALL YOUR DATA PROBLEMS
+
+Supporting subtext
+
+Two CTA buttons:
+
+Primary: Get a Free Consultation
+
+Secondary: View Our Services
+
+Optional animated background or subtle data visual
+
+What We Do (Snapshot)
+
+Display as icon cards:
+
+Business Dashboards & Reporting
+
+MIS & Management Reports
+
+Data Automation (Excel, Python, SQL)
+
+Workflow & Process Automation
+
+Custom Analytics Solutions
+
+Why Datum (Highlights)
+
+Use short bullets or cards:
+
+No need to hire a full data team
+
+Fast delivery & practical solutions
+
+Business-first, not just technical
+
+Cost-effective and scalable
+
+SERVICES PAGE
+
+Create separate service sections or cards:
+
+Dashboard & Reporting Solutions
+
+Excel Dashboards
+
+Power BI / Tableau
+
+KPI Tracking
+
+Executive Views
+
+MIS & Business Reporting
+
+Daily / Weekly / Monthly MIS
+
+Automated Reports
+
+Error Reduction
+
+Business-friendly formats
+
+Data Automation
+
+Excel Automation
+
+Python Scripts
+
+SQL Pipelines
+
+Data Cleaning
+
+Workflow Automation
+
+End-to-end workflows
+
+Cross-tool integrations
+
+Process optimization
+
+Custom solutions
+
+INDUSTRIES PAGE
+
+Display industries as cards or grid:
+
+Finance & Banking
+
+Retail & E-commerce
+
+Startups & SMEs
+
+Operations & Supply Chain
+
+Sales & Marketing Teams
+
+Include closing line:
+
+If your industry works with data, we can help.
+
+HOW WE WORK (PROCESS PAGE)
+
+Use a step-based timeline or numbered cards:
+
+Understand the Problem
+
+Review Data
+
+Build the Solution
+
+Review & Iterate
+
+Delivery & Support
+
+WHY DATUM PAGE
+
+Strong positioning page with bullets:
+
+Business-focused solutions
+
+Quick turnaround
+
+Clear communication
+
+Strong analytics expertise
+
+Flexible engagement models
+
+Closing statement emphasized visually:
+
+We don’t just build dashboards.
+We solve data problems.
+
+ABOUT US PAGE
+
+Clean, human, startup story:
+
+What Datum is
+
+Mission
+
+How we work as an extended data team
+
+No hiring overhead for clients
+
+PRICING PAGE (OPTIONAL)
+
+Simple pricing explanation:
+
+One-time Projects
+
+Monthly Retainers
+
+On-demand Support
+
+CTA:
+Contact us for a custom quote
+
+CONTACT PAGE
+
+Minimal & clean:
+
+Email: contact@datumanalytics.com
+
+LinkedIn: Datum Analytics
+
+Response time: Within 24 hours
+
+Contact form with:
+
+Name
+
+Email
+
+Message
+
+Submit button
+
+🔚 FOOTER
+
+Include:
+
+Company name & short tagline
+
+Quick links
+
+Contact email
+
+LinkedIn link
+
+Copyright
+
+🚀 Output Expectations
+
+Generate complete website code
+
+Well-structured files
+
+Clean comments
+
+Professional UI
+
+Ready to deploy
