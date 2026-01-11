@@ -1,4 +1,4 @@
-import { Terminal, Linkedin, Twitter, Github } from "lucide-react";
+import { Terminal, Linkedin, Phone } from "lucide-react";
 import { Link } from "wouter";
 
 export function Footer() {
@@ -40,18 +40,17 @@ export function Footer() {
 
           <div>
             <h3 className="font-heading font-semibold mb-4 text-foreground">Connect</h3>
-            <div className="flex gap-4">
-              <a href="#" className="p-2 bg-muted rounded-full hover:bg-primary hover:text-white transition-all">
+            <div className="flex flex-col gap-3">
+              <a href="https://linkedin.com/company/datumanalytics" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors">
                 <Linkedin className="w-5 h-5" />
+                <span>LinkedIn</span>
               </a>
-              <a href="#" className="p-2 bg-muted rounded-full hover:bg-primary hover:text-white transition-all">
-                <Twitter className="w-5 h-5" />
-              </a>
-              <a href="#" className="p-2 bg-muted rounded-full hover:bg-primary hover:text-white transition-all">
-                <Github className="w-5 h-5" />
+              <a href="tel:+919876543210" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors">
+                <Phone className="w-5 h-5" />
+                <span>+91 98765 43210</span>
               </a>
             </div>
-            <p className="mt-4 text-sm text-muted-foreground">
+            <p className="mt-6 text-sm text-muted-foreground">
               © {new Date().getFullYear()} Datum Analytics.
             </p>
           </div>
