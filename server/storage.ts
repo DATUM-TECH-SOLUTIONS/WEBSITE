@@ -1,15 +1,28 @@
 import { contactSubmissions, type InsertContact, type ContactSubmission } from "@shared/schema";
-import { db } from "./db";
 
 export interface IStorage {
   createContactSubmission(contact: InsertContact): Promise<ContactSubmission>;
 }
 
-export class DatabaseStorage implements IStorage {
+export class MemStorage implements IStorage {
+  private contactSubmissions: Map<number, ContactSubmission>;
+  private currentId: number;
+
+  constructor() {
+    this.contactSubmissions = new Map();
+    this.currentId = 1;
+  }
+
   async createContactSubmission(contact: InsertContact): Promise<ContactSubmission> {
-    const [submission] = await db.insert(contactSubmissions).values(contact).returning();
+    const id = this.currentId++;
+    const submission: ContactSubmission = { 
+      ...contact, 
+      id, 
+      createdAt: new Date() 
+    };
+    this.contactSubmissions.set(id, submission);
     return submission;
   }
 }
 
-export const storage = new DatabaseStorage();
+export const storage = new MemStorage();
