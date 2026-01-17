@@ -57,8 +57,8 @@ export default function Services() {
               "Data cleaning & transformation",
               "Database migration"
             ]}
-            image="https://images.unsplash.com/photo-1518186239717-2e9b6f4a89b6?auto=format&fit=crop&q=80&w=2070"
-            // HTML Comment: Modern high-tech data background
+            image="https://cdn.prod.website-files.com/64fef88ee8b22d3d21b715a2/657c2bfd9d07f76a47c70ce8_64c0dfda42c1ee625bb4640c_Blog%2520image%2520(1).webp"
+            // HTML Comment: Data engineering visualization
           />
         </div>
 
