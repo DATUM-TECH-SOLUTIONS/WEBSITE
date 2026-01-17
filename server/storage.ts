@@ -11,7 +11,7 @@ export class MemStorage implements IStorage {
   constructor() {
     this.contactSubmissions = new Map();
     this.currentId = 1;
-  }hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh
+  }
 
   async createContactSubmission(contact: InsertContact): Promise<ContactSubmission> {
     const id = this.currentId++;
