@@ -41,7 +41,7 @@ export function Footer() {
           <div>
             <h3 className="font-heading font-semibold mb-4 text-foreground">Connect</h3>
             <div className="flex flex-col gap-3">
-              <a href="https://linkedin.com/company/datumanalytics" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors">
+              <a href="https://www.linkedin.com/feed/update/urn:li:activity:7416001482518347776" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors">
                 <Linkedin className="w-5 h-5" />
                 <span>LinkedIn</span>
               </a>

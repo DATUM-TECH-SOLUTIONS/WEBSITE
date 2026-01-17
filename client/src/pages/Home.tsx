@@ -23,9 +23,9 @@ export default function Home() {
             <span className="inline-block px-4 py-2 rounded-full bg-primary/10 text-primary border border-primary/20 text-sm font-semibold mb-8">
               Data Analytics & Automation Agency
             </span>
-            <h1 className="text-4xl md:text-7xl font-heading font-extrabold tracking-tight mb-8 leading-tight">
-              one stop for all your <br />
-              <span className="text-gradient-cyan">data problems</span>
+            <h1 className="text-4xl md:text-7xl font-serif font-extrabold tracking-tight mb-8 leading-tight">
+              One Stop For All Your <br />
+              <span className="text-gradient-cyan">Data Problems</span>
             </h1>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto mb-10 leading-relaxed">
               We help businesses unlock the true potential of their data through modern engineering,

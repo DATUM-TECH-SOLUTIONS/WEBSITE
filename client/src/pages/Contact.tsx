@@ -57,7 +57,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <p className="font-semibold mb-1">LinkedIn</p>
-                    <a href="https://linkedin.com/company/datumanalytics" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">Datum Analytics</a>
+                    <a href="https://www.linkedin.com/feed/update/urn:li:activity:7416001482518347776" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors text-xs break-all">Datum Analytics</a>
                   </div>
                 </div>
                 
